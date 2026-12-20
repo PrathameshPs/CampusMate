@@ -117,7 +117,7 @@ Open the local URL displayed by Vite in your browser.
 ![Task Created](screenshots/task-created.png)
 
 ### 5. Search Tasks
-![Search Tasks](screenshots/search-task.png)
+![Search Tasks](screenshots/search.png)
 ## Database
 
 CampusMate uses MongoDB Atlas to store task information. Configure your database connection securely through environment variables.
