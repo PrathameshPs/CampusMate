@@ -105,19 +105,16 @@ Open the local URL displayed by Vite in your browser.
 ## 📸 Application Screenshots
 
 ### 1. CampusMate Dashboard
-![CampusMate Dashboard](screenshots/dashboard.png)
+![CampusMate Dashboard](./Screenshots/dashboard.png)
 
 ### 2. Task Management
-![Task List](screenshots/task-list.png)
+![Task Management](./Screenshots/task-list.png)
 
 ### 3. Add New Task
-![Add Task](screenshots/add-task.png)
+![Add Task](./Screenshots/add-task.png)
 
-### 4. Task Created Successfully
-![Task Created](screenshots/task-created.png)
-
-### 5. Search Tasks
-![Search Tasks](screenshots/search.png)
+### 4. Search Tasks
+![Search Tasks](./Screenshots/search.png)
 ## Database
 
 CampusMate uses MongoDB Atlas to store task information. Configure your database connection securely through environment variables.
